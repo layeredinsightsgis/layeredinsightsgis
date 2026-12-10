@@ -1567,3 +1567,5 @@ text.hd-sm2[x="262"] { text-anchor: middle; }
 .guide-fig { margin: 22px 0 8px !important; }
 .guide-fig svg { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: 12px; }
 .guide-fig figcaption { margin-top: 10px; font-size: 0.9rem; color: var(--muted); line-height: 1.5; }
+.guide-fig img { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: 12px; }
+.guide-fig-narrow { max-width: 440px; }
